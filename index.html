@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pieces That Found Their Way Home</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f3e9df;
+    color: #3b2922;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 8%;
+    background: rgba(59, 41, 34, 0.95);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    color: #f5e9dc;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #f5e9dc;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    padding: 120px 20px 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(59,41,34,0.25), rgba(59,41,34,0.25)),
+        #c8a994;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.small-title {
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 82px);
+    line-height: 1.05;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.author {
+    font-size: 18px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.tagline {
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+.read-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 35px;
+    border: 1px solid #3b2922;
+    color: #3b2922;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.read-btn:hover {
+    background: #3b2922;
+    color: #f3e9df;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 100px 10%;
+    text-align: center;
+    background: #fffaf5;
+}
+
+.about h2,
+.contents h2,
+.reader h2 {
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+/* CONTENTS */
+
+.contents {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.chapter-list {
+    max-width: 700px;
+    margin: auto;
+}
+
+.chapter {
+    padding: 18px;
+    border-bottom: 1px solid #cbb9aa;
+    font-size: 17px;
+}
+
+.chapter span {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    opacity: 0.6;
+}
+
+/* READER */
+
+.reader {
+    padding: 100px 5%;
+    text-align: center;
+    background: #fffaf5;
+}
+
+.reader p {
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.book-frame {
+    max-width: 1100px;
+    margin: auto;
+    background: #3b2922;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+iframe {
+    width: 100%;
+    height: 800px;
+    border: none;
+    background: white;
+}
+
+/* FOOTER */
+
+footer {
+    background: #3b2922;
+    color: #f3e9df;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer p {
+    margin: 7px;
+}
+
+.quote {
+    font-style: italic;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    nav {
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 13px;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding-top: 120px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .about,
+    .contents,
+    .reader {
+        padding: 70px 7%;
+    }
+
+    iframe {
+        height: 600px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <div class="logo">
+        PULI.NISCHALA
+    </div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#contents">Contents</a>
+        <a href="#reader">Read</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            A Novel
+        </div>
+
+        <h1>
+            Pieces That Found<br>
+            Their Way Home
+        </h1>
+
+        <div class="author">
+            Written by PULI.NISCHALA
+        </div>
+
+        <p class="tagline">
+            A story about choosing yourself, finding your people,
+            and discovering the way home.
+        </p>
+
+        <a href="#reader" class="read-btn">
+            READ THE NOVEL
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about">
+
+    <h2>About the Story</h2>
+
+    <p>
+        Mira Advani spent her life trying to be the perfect daughter,
+        until one day she finally chooses herself.
+        What follows is a journey of finding courage,
+        rediscovering forgotten dreams, and learning that
+        sometimes home is something we find along the way.
+    </p>
+
+</section>
+
+
+<!-- CONTENTS -->
+
+<section class="contents" id="contents">
+
+    <h2>Contents</h2>
+
+    <div class="chapter-list">
+
+        <div class="chapter">
+            <span>Prologue</span>
+            The Girl by the Sea
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 1</span>
+            The Perfect Child
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 2</span>
+            A Stranger
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 3</span>
+            Home
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 4</span>
+            I Can't Do This Anymore
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 5</span>
+            The Morning After
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 6</span>
+            Just Us
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 7</span>
+            A Little Space to Breathe
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 8</span>
+            Starting Over
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 9</span>
+            The Client
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 10</span>
+            The House
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 11</span>
+            Unexpected Family
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 12</span>
+            The Things We Don't Say
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 13</span>
+            After the House
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 14</span>
+            No Reason
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 15</span>
+            The Pieces
+        </div>
+
+        <div class="chapter">
+            <span>Chapter 16</span>
+            Home
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- READER -->
+
+<section class="reader" id="reader">
+
+    <h2>Read the Novel</h2>
+
+    <p>
+        Turn the pages and enter Mira's story.
+    </p>
+
+    <div class="book-frame">
+
+        <iframe src="novel.pdf"></iframe>
+
+    </div>
+
+    <div style="margin-top: 25px;">
+        <a href="novel.pdf" target="_blank" class="read-btn">
+            Open / Download PDF
+        </a>
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p class="quote">
+        "A story about choosing yourself, finding your people,
+        and discovering the way home."
+    </p>
+
+    <p>
+        ©️ 2026 PULI.NISCHALA
+    </p>
+
+</footer>
+
+</body>
+</html>
